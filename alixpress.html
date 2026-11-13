@@ -1,42 +1,63 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="pt">
 <head>
-  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
-  <title> ALIXPRESS MDA</title>
-     <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Produtos AliExpress - Mercado dos Amigos</title>
+  <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="styles2.css">
-  <script src="script.js" defer></script>
-  <script src="produtos.js" defer></script>
-</head>
-  
 </head>
 <body>
-  
-  
-    <div class="menu-categorias">
-    
-      <button oneclick="mostrarcategoria()"> VER PRODUTOS</button>
-  </div>
-  
-  
-  
-  
-  <!-- CATEGORIAS OCULTAS -->
-<div id="categorias" style="display:none;">
-  <div class="categorias">
-    <button onclick="filtrarCategoria('Livros')">📚 LIVROS</button>
-    <button onclick="filtrarCategoria('Eletrônicos')">📱 ELETRÔNICOS</button>
-    <button onclick="filtrarCategoria('Serviços')">💻 SERVIÇOS</button>
-    <button onclick="filtrarCategoria('Roupas')">👕 ROUPAS</button>
-    <button onclick="filtrarCategoria('Jogos')">🎮 JOGOS</button>
-    <button onclick="filtrarCategoria('Perfumes')">👃 PERFUMES</button>
-      <button onclick="filtrarCategoria('tester')">👃 tester</button>
-  </div>
-</div>
-<section id="catalogo"></section>
 
-   <div id="modal" class="modal">
+  <!-- HEADER SIMPLES -->
+  <header class="topo">
+    <div class="logo-area">
+      <img src="logo.png" alt="Logo">
+      <div>
+        <h1>Produtos AliExpress</h1>
+        <p class="slogan">Mercado dos Amigos</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- VOLTAR -->
+  <div class="menu-categorias">
+    <a href="index.html" class="btn-menu" style="display:inline-block; width:auto; padding:10px 20px; font-size:0.95rem;">↩️ Página Inicial</a>
+  </div>
+
+  <!-- PESQUISA -->
+  <div class="pesquisa">
+    <input 
+      type="text" 
+      id="barraPesquisa" 
+      placeholder="🔍 Procurar produto..." 
+      onkeyup="pesquisarProduto()"
+    >
+  </div>
+
+  <!-- BOTÃO CATEGORIAS -->
+  <div class="menu-categorias">
+    <button onclick="mostrarCategorias()">📂 Ver Categorias</button>
+  </div>
+
+  <!-- CATEGORIAS -->
+  <div id="categorias" style="display:none;">
+    <div class="categorias">
+      <button onclick="filtrarCategoria('Todos')">Todos</button>
+      <button onclick="filtrarCategoria('Livros')">📚 Livros</button>
+      <button onclick="filtrarCategoria('Eletrônicos')">📱 Eletrônicos</button>
+      <button onclick="filtrarCategoria('Serviços')">💻 Serviços</button>
+      <button onclick="filtrarCategoria('Roupas')">👕 Roupas</button>
+      <button onclick="filtrarCategoria('Jogos')">🎮 Jogos</button>
+      <button onclick="filtrarCategoria('Perfumes')">👃 Perfumes</button>
+    </div>
+  </div>
+
+  <!-- CATÁLOGO -->
+  <section id="catalogo"></section>
+
+  <!-- MODAL DETALHES -->
+  <div id="modal" class="modal">
     <div class="modal-content">
       <span class="fechar" onclick="fecharModal()">&times;</span>
       <img id="modal-img" alt="Produto">
@@ -44,7 +65,7 @@
       <p id="modal-estado"></p>
       <p id="modal-preco"></p>
       <p id="modal-descricao"></p>
-      <button id="btn-comprar">Comprar no WhatsApp</button>
+      <button id="btn-comprar">💬 Comprar no WhatsApp</button>
     </div>
   </div>
 
@@ -55,32 +76,12 @@
       <img id="imgGrande" alt="Imagem Grande">
     </div>
   </div>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-    
-  <div class="boasvindas">
-    <a href="index.html"
-      <button> PAGINA INICIAL ↩️</button>
-      </a>
+
+  <div class="mdagif">
+    <img src="mda.gif" alt="Mercado dos Amigos">
   </div>
-  
-  
-    <div class="mdagif">
-  <img src="mda.gif" alt=" log">
-    </div>
-  
+
+  <script src="produtos.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
