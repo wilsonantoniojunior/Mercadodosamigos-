@@ -1,4 +1,4 @@
-const numeroWhats = "258858504106";
+const numeroWhats = "258845016462";
 
 const itens = [
 // lista de iphones
