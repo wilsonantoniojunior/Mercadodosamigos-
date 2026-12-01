@@ -79,5 +79,41 @@
 
   <script src="produtos.js"></script>
   <script src="script.js"></script>
+
+
+  <script>
+  function aplicarLazy(elemento) {
+    if (elemento.tagName === "IMG" && !elemento.hasAttribute("loading")) {
+      elemento.setAttribute("loading", "lazy");
+    }
+    // Caso o JS insira um bloco inteiro (ex: uma div cheia de imagens)
+    if (elemento.querySelectorAll) {
+      elemento.querySelectorAll("img").forEach((img) => {
+        if (!img.hasAttribute("loading")) {
+          img.setAttribute("loading", "lazy");
+        }
+      });
+    }
+  }
+
+  // 1. Aplica nas imagens que já estão no HTML
+  document.addEventListener("DOMContentLoaded", () => {
+    aplicarLazy(document.body);
+  });
+
+  // 2. Vigia e aplica nas imagens criadas depois pelo JS
+  const observador = new MutationObserver((mutacoes) => {
+    mutacoes.forEach((mutacao) => {
+      mutacao.addedNodes.forEach((no) => {
+        if (no.nodeType === 1) { // Garante que é uma tag HTML
+          aplicarLazy(no);
+        }
+      });
+    });
+  });
+
+  observador.observe(document.body, { childList: true, subtree: true });
+</script>
+
 </body>
 </html>
