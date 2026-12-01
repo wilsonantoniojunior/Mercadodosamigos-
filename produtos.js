@@ -1,22 +1,387 @@
 const numeroWhats = "258858504106";
 
 const itens = [
+// lista de iphones
+
+    {
+    nome: "IPHONE 11",
+    preco: "18 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 11.jpg",
+    descricao: "128GB ",
+    categoria: "Celulares"
+  },
+
+  {
+    nome: "IPHONE 11 PRO MAX",
+    preco: "25 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 11 pro max.jpg",
+    descricao: "256GB ",
+    categoria: "Celulares"
+  },
+
   {
     nome: "IPHONE 12",
-    preco: "18 000 MZN",
-    estado: "USADO - Em bom estado",
-    img: "img/iphone12.jpg",
-    descricao: "128GB, Face ID off, bateria 80%, sem rachas, fora da caixa.",
-    categoria: "Eletrônicos"
+    preco: "21 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 12.jpg",
+    descricao: "128GB ",
+    categoria: "Celulares"
   },
+
   {
-    nome: "IPHONE X",
-    preco: "7 000 MZN",
-    estado: "USADO - Em bom estado",
-    img: "img/iphonex.jpg",
-    descricao: "256GB, boa bateria, Face ID off. Às vezes desliga ao efetuar chamada.",
-    categoria: "Eletrônicos"
+    nome: "IPHONE 12 PRO MAX",
+    preco: "33 500 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 12 pro max.jpg",
+    descricao: "256GB ",
+    categoria: "Celulares"
   },
+
+  {
+    nome: "IPHONE 13",
+    preco: "28 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 13.jpg",
+    descricao: "128GB ",
+    categoria: "Celulares"
+  },
+
+  {
+    nome: "IPHONE 13 PRO MAX",
+    preco: "44 500 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 13 pro max.jpg",
+    descricao: "256GB ",
+    categoria: "Celulares"
+  },
+
+  {
+    nome: "IPHONE 14",
+    preco: "33 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 14.jpg",
+    descricao: "128GB ",
+    categoria: "Celulares"
+  },
+
+  {
+    nome: "IPHONE 14 PRO MAX",
+    preco: "50 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 14 pro max.jpg",
+    descricao: "256GB ",
+    categoria: "Celulares"
+  },
+
+  {
+    nome: "IPHONE 15",
+    preco: "43 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 15.jpg",
+    descricao: "128GB ",
+    categoria: "Celulares"
+  },
+
+  {
+    nome: "IPHONE 15 PRO MAX",
+    preco: "67 500 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 15 pro max.jpg",
+    descricao: "128GB ",
+    categoria: "Celulares"
+  },
+
+ {
+    nome: "IPHONE 16",
+    preco: "60 000MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 16.jpg",
+    descricao: "128GB ",
+    categoria: "Celulares"
+  },
+
+  {
+    nome: "IPHONE 16 PRO MAX",
+    preco: "80 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Iphone/Iphone 16 pro max.jpg",
+    descricao: "256GB ",
+    categoria: "Celulares"
+  },
+//lista de samsung 
+{
+    nome: "SAMSUNG GALAXY a07",
+    preco: "10 000 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Samsung/Samsung a07.jpg",
+    descricao: "4GB DE RAM/64 DE ARMAZENAMENTO, 50mp CAMERA.",
+    categoria: "Celulares"
+  },
+
+{
+    nome: "SAMSUNG GALAXY a07s",
+    preco: "11 000 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Samsung/Samsung a07s.jpg",
+    descricao: "4GB DE RAM/64 DE ARMAZENAMENTO, 50mp CAMERA.",
+    categoria: "Celulares"
+  },
+
+{
+    nome: "SAMSUNG GALAXY a16",
+    preco: "13 000 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Samsung/Samsung a16.jpg",
+    descricao: "4GB DE RAM/128 DE ARMAZENAMENTO, 50mp CAMERA.",
+    categoria: "Celulares"
+  },
+
+{
+    nome: "SAMSUNG GALAXY a17",
+    preco: "13 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Samsung/Samsung a17.jpg",
+    descricao: "4GB DE RAM/128 DE ARMAZENAMENTO, 50mp CAMERA.",
+    categoria: "Celulares"
+  },
+
+{
+    nome: "SAMSUNG GALAXY a26",
+    preco: "19 000 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Samsung/Samsung a26.jpg",
+    descricao: "6GB DE RAM/128 DE ARMAZENAMENTO. 5G",
+    categoria: "Celulares"
+  },
+
+
+{
+    nome: "SAMSUNG GALAXY a36",
+    preco: "22 500 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Samsung/Samsung a36.jpg",
+    descricao: "8GB DE RAM/128 DE ARMAZENAMENTO, 5G",
+    categoria: "Celulares"
+  },
+
+
+{
+    nome: "SAMSUNG GALAXY a37",
+    preco: "30 500 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Samsung/Samsung a37.jpg",
+    descricao: "8GB DE RAM/64 DE ARMAZENAMENTO, 5G.",
+    categoria: "Celulares"
+  },
+
+{
+    nome: "SAMSUNG GALAXY a56",
+    preco: "31 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Samsung/Samsung a56.jpg",
+    descricao: "8GB DE RAM/256 DE ARMAZENAMENTO, 5G.",
+    categoria: "Celulares"
+  },
+
+// LISTA DE REDMI
+{
+    nome: " REDMI A5",
+    preco: "8 000 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Redmi/Redmi a5.jpg",
+    descricao: "3GB DE RAM/64 DE ARMAZENAMENTO, 50mp CAMERA.",
+    categoria: "Celulares"
+  },
+
+{
+    nome: " REDMI 15",
+    preco: "12 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Redmi/Redmi 15.jpg",
+    descricao: "6GB DE RAM/128DE ARMAZENAMENTO, 50mp CAMERA.",
+    categoria: "Celulares"
+  },
+
+{
+    nome: " REDMI NOTE 14",
+    preco: "15 500 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Redmi/Redmi note 14.jpg",
+    descricao: "6GB DE RAM/128DE ARMAZENAMENTO.",
+    categoria: "Celulares"
+  },
+
+{
+    nome: " REDMI NOTE 14 PRO PLUS ",
+    preco: "27 500 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Redmi/Redmi note 14pro.jpg",
+    descricao: "8GB DE RAM/256 DE ARMAZENAMENTO.",
+    categoria: "Celulares"
+  },
+
+
+{
+    nome: " REDMI NOTE 15 ",
+    preco: "16 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Redmi/Redmi note 15.jpg",
+    descricao: "8GB DE RAM/128DE ARMAZENAMENTO.",
+    categoria: "Celulares"
+  },
+
+{
+    nome: " REDMI NOTE 15 PRO ",
+    preco: "23 900 MZN",
+    estado: "NOVO",
+    img: "img/Celulares/Redmi/Redmi note 15 pro.jpg",
+    descricao: "8GB DE RAM/256 DE ARMAZENAMENTO.",
+    categoria: "Celulares"
+  },
+
+//lista de PC
+{
+    nome: " TECLADO TJ ",
+    preco: "400 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/teclado tj.jpg",
+    descricao: "TECLADO IDEIAL PARA TRABLHOS E JOGOS",
+    categoria: "Pc"
+  },
+{
+    nome: " kit MOUSE 3 TECLADO",
+    preco: "450 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/kit colorido.jpg",
+    descricao: "KIT MOUSE E TECLADO, COM CONEXÃO BLUETOOTH.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " USB HUB ",
+    preco: "300 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/usb hub 2.jpg",
+    descricao: "HUB COM ENTRADA USB 3.0  E USB-C E MEMORIAS.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " USB HUB ",
+    preco: "250MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/usb hub.jpg",
+    descricao: "USB HUB NORMAL.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " CARREGADOR UNIVERSAL",
+    preco: "800 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/carregador universal.jpg",
+    descricao: "CARREGADOR UNICVERSAL PARA LEPTOP.",
+    categoria: "Pc"
+  },
+
+
+{
+    nome: " HDMI TO TYPE-C ",
+    preco: "400 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/hdmi to type c.jpg",
+    descricao: "CABO DE IMAGEM USB-C PARA HDMI.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " HDMI TO VGA ",
+    preco: "250 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/hdmi to vja.jpg",
+    descricao: " CABO HD CONVERSOR, HDMI PARA VGA.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " HDMI SPLINTER",
+    preco: "550 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/hdmi splinter.jpg",
+    descricao: "HDMI SPLINTER COM UMA OTIMA QUALIDADE.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " PROJECTOR  ",
+    preco: "1500 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/projector amarelo.jpg",
+    descricao: "MINI PROJECTOR LED, COM ENTRADAS HDMI.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " HEADPHONE ",
+    preco: "600 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/headphone sy44.jpg",
+    descricao: " FONES DE OUVIDO  MODELO SY44, COM MICRO E SAIDA USB PARA PC.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " HEADPHONE ",
+    preco: "600 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/headphone jbl.jpg",
+    descricao: "FONE DE OUVIDO JBL CONEXÃO BLUETOOTH.",
+    categoria: "Pc"
+  },
+
+
+{
+    nome: " HEAPHONE GAMER",
+    preco: "700 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/headphone sy83.jpg",
+    descricao: " COM DESIGNER DE GAMERS, CONTA COM UMA MICROFONE E A SAIDA USB PARA PC.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " HEADPHONE ",
+    preco: "500 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/headphone anc .jpg",
+    descricao: "HEADPHONE ANC COM CONEXÃO BLUETOOTH.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " HEADPHONE ",
+    preco: " 600 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/headphone g6.jpg",
+    descricao: "HEADPHONE GAMER COM SAIDA P2, PARA PC, XBOX E PLAYSTATION.",
+    categoria: "Pc"
+  },
+
+{
+    nome: " WIFI REPETIDOR ",
+    preco: "500 MZN",
+    estado: "NOVO",
+    img: "img/Computador/Teclado/wifi repetidor.jpg",
+    descricao: " REPETE O SINAL DE OUTRA REDE OU DE UMA CONEXÃO WIRLESS.",
+    categoria: "Pc"
+  },
+
+
+  
+
+//
   {
     nome: "CURRICULUM VITAE",
     preco: "200 / 300 MZN",
@@ -49,6 +414,8 @@ const itens = [
     descricao: "Empréstimo de dinheiro a partir de 500MT, 20 dias de reembolso. Consulte os T&C.",
     categoria: "Serviços"
   },
+
+//games e controles
   {
     nome: "PLAYSTATION 5",
     preco: "40 000 MZN",
@@ -64,7 +431,35 @@ const itens = [
     img: "img/play5digital.jpg",
     descricao: "1TB, 1 controlo, 2 jogos.",
     categoria: "Jogos"
-  }
+  },
+
+  {
+    nome: "JOYSTICK PS4",
+    preco: "1000 MZN",
+    estado: "NOVO",
+    img: "img/jogos/Joystick/joystick de ps4.jpg",
+    descricao: "CONTROLE COMPATIVEL COM PS4 , ANDROID E IOS.",
+    categoria: "Jogos"
+  },
+
+ {
+    nome: "JOYSTICK PS3",
+    preco: "750MZN",
+    estado: "NOVO",
+    img: "img/jogos/Joystick/joystick de ps3.jpg",
+    descricao: "CONTROLE COMPATIVEL COM PS3, ANDROID.",
+    categoria: "Jogos"
+  },
+
+ {
+    nome: "JOYSTICK PARA PC",
+    preco: "600 MZN",
+    estado: "NOVO",
+    img: "img/jogos/Joystick/joystick transparente de pc.jpg",
+    descricao: "CONTROLE DUPLO DE PC, TRANSPARENTE.",
+    categoria: "Jogos"
+  },
+
 ];
 
 // Renderiza os produtos
