@@ -473,7 +473,7 @@ const itens = [
     nome: "COLAR INOX",
     preco: "350 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/colar 2.jpg",
+    img: "img/Bijuterias/colares/colar.jpg",
     descricao: "FEMENINO,COLAR INOX",
     categoria: "Colares"
   },
