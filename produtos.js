@@ -1,4 +1,4 @@
-const numeroWhats = "258845016462";
+const numeroWhats = "258858504106";
 
 const itens = [
 // lista de iphones
@@ -459,7 +459,95 @@ const itens = [
     descricao: "CONTROLE DUPLO DE PC, TRANSPARENTE.",
     categoria: "Jogos"
   },
+// lista de colares
+   {
+    nome: "COLAR INOX",
+    preco: "350 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/Colares/colar.jpg",
+    descricao: "MASCULINO MEDIO, COLAR INOX.",
+    categoria: "Colares"
+  },
 
+    {
+    nome: "COLAR INOX",
+    preco: "350 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/colares/colar (2).jpg",
+    descricao: "FEMENINO,COLAR INOX",
+    categoria: "Colares"
+  },
+ 
+    {
+    nome: "COLAR INOX",
+    preco: "350 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/colares/colar (3).jpg",
+    descricao: "FEMENINO,COLAR INOX",
+    categoria: "Colares"
+  },
+
+    {
+    nome: "COLAR INOX",
+    preco: "350 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/colares/colar (4).jpg",
+    descricao: " FEMENINO,COLAR  INOX",
+    categoria: "Colares"
+  },
+
+    {
+    nome: "CONJUNTO INOX",
+    preco: "350 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/colares/conjunto (1).jpg",
+    descricao: "CONJUNTO MASCULINO, FIO E MASCOTE",
+    categoria: "Colares"
+  },
+
+     {
+    nome: "CONJUNTO INOX",
+    preco: "420 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/colares/conjunto (2).jpg",
+    descricao: "CONJUNTO FEMENINO, FIO E MASCOTE",
+    categoria: "Colares"
+  },
+
+     {
+    nome: "CONJUNTO INOX",
+    preco: "420 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/colares/conjunto (3).jpg",
+    descricao: "CONJUNTO FEMENINO, FIO E MASCOTE",
+    categoria: "Colares"
+  },
+
+     {
+    nome: "CONJUNTO INOX",
+    preco: "420 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/colares/conjunto (4).jpg",
+    descricao: "CONJUNTO FEMENINO, FIO E MASCOTE",
+    categoria: "Colares"
+  },
+
+     {
+    nome: "MASCOTE INOX",
+    preco: "250 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/colares/mascote.jpg",
+    descricao: "MASCOTE FEMENINO.",
+    categoria: "Colares"
+  },
+     {
+    nome: "PESCOTE INOX",
+    preco: "250 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/colares/mascote.jpg",
+    descricao: "PESCOTE FEMENINO.",
+    categoria: "Colares"
+  },
 ];
 
 // Renderiza os produtos
