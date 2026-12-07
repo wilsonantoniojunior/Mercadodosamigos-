@@ -593,6 +593,6 @@ card.innerHTML = `
 }
 
 // Mostra todos os produtos ao carregar a página
-document.addEventListener("DOMContentLoaded", function() {
+ocument.addEventListener("DOMContentLoaded", function() {
   renderizar(itens);
 });
