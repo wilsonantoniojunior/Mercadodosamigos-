@@ -416,122 +416,20 @@ const itens = [
   },
 
 //games e controles
-{
-    nome: "PLAYSTATION 4",
-    preco: "17 500 MZN",
-    estado: "USADO - Excelente estado",
-    img: "img/Jogos/Playstation/ps4 pro.jpg",
-    descricao: "PLAYSATION 4 PRO, CRECADO, 1TB HDD, 2 CONTROLES, 23 JOGOS.",
-    categoria: "Jogos"
-  },
-
- {
-    nome: " SONY PLAYSTATION 4",
-    preco: "15 500 MZN",
-    estado: "USADO - Excelente estado",
-    img: "img/Jogos/Playstation/ps4 slim.jpg",
-    descricao: "PLAYSATION 4 SLIM, CRECADO, 1TB HDD, 2 CONTROLES, 23 JOGOS.",
-    categoria: "Jogos"
-  },
-
- {
-    nome: "PLAYSTATION 4",
-    preco: "13 500 MZN",
-    estado: "USADO - Excelente estado",
-    img: "img/Jogos/Playstation/ps4 fat.jpg",
-    descricao: "PLAYSATION 4 FAT, CRECADO, 1TB HDD, 2 CONTROLES, 23 JOGOS.",
-    categoria: "Jogos"
-  },
-
-
   {
-    nome: "PLAYSTATION 5 PRO ",
-    preco: "95 000 MZN",
-    estado: "USADO - Excelente estado",
-    img: "img/Jogos/Playstation/ps5 pro.jpg",
-    descricao: " PLAYSTATION 5 PRO, 2TB, 1 CONTROLE.",
-    categoria: "Jogos"
-  },
-
-  {
-    nome: "PLAYSTATION 5 ",
-    preco: "45 000 MZN",
-    estado: "USADO - Excelente estado",
-    img: "img/Jogos/Playstation/ps5 fat cd.jpg",
-    descricao: " PLAYSTATION 5 FAT CD, 1TB, 1 CONTROLE.",
-    categoria: "Jogos"
-  },
-
-{
-    nome: "PLAYSTATION 5 ",
-    preco: "42 000 MZN",
-    estado: "USADO - Excelente estado",
-    img: "img/Jogos/Playstation/ps5 fat digital.jpg",
-    descricao: " PLAYSTATION 5 FAT DIGITAL, 1TB, 1 CONTROLE.",
-    categoria: "Jogos"
-  },
-
-{
-    nome: "PLAYSTATION 5  ",
-    preco: "55 000 MZN",
-    estado: "USADO - Excelente estado",
-    img: "img/Jogos/Playstation/ps5 slim cd.jpg",
-    descricao: " PLAYSTATION 5 SLIM CD, 1TB, 1 CONTROLE.",
-    categoria: "Jogos"
-  },
-
-{
-    nome: "PLAYSTATION 5  ",
-    preco: "50 000 MZN",
-    estado: "USADO - Excelente estado",
-    img: "img/Jogos/Playstation/ps5 slim digital.jpg",
-    descricao: " PLAYSTATION 5 SLIM DIGITAL, 1TB, 1 CONTROLE.",
-    categoria: "Jogos"
-  },
-
-{
-    nome: "XBOX SERIES X  ",
+    nome: "PLAYSTATION 5",
     preco: "40 000 MZN",
-    estado: "USADO - Excelente estado",
-    img: "img/Jogos/Playstation/xbox series x.jpg",
-    descricao: " XBOX SERIES X, 1TB, 1 CONTROLE.",
+    estado: "NOVO",
+    img: "img/play5.jpg",
+    descricao: "1TB, 1 controlo, 2 jogos.",
     categoria: "Jogos"
   },
-
-{
-    nome: "XBOX SERIES S  ",
-    preco: "30 000 MZN",
-    estado: "USADO - Excelente estado",
-    img: "img/Jogos/Playstation/xbox series s.jpg",
-    descricao: " XBOX SERIES S, 512gb, 1 CONTROLE.",
-    categoria: "Jogos"
-  },
-
-
   {
-    nome: "JOYSTICK PS4",
-    preco: "1000 MZN",
-    estado: "NOVO",
-    img: "img/jogos/Joystick/joystick de ps4.jpg",
-    descricao: "CONTROLE COMPATIVEL COM PS4 , ANDROID E IOS.",
-    categoria: "Jogos"
-  },
-
- {
-    nome: "JOYSTICK PS3",
-    preco: "750MZN",
-    estado: "NOVO",
-    img: "img/jogos/Joystick/joystick de ps3.jpg",
-    descricao: "CONTROLE COMPATIVEL COM PS3, ANDROID.",
-    categoria: "Jogos"
-  },
-
- {
-    nome: "JOYSTICK PARA PC",
-    preco: "600 MZN",
-    estado: "NOVO",
-    img: "img/jogos/Joystick/joystick transparente de pc.jpg",
-    descricao: "CONTROLE DUPLO DE PC, TRANSPARENTE.",
+    nome: "PLAYSTATION 5 DIGITAL",
+    preco: "35 000 MZN",
+    estado: "USADO - Excelente estado",
+    img: "img/play5digital.jpg",
+    descricao: "1TB, 1 controlo, 2 jogos.",
     categoria: "Jogos"
   },
 
@@ -561,7 +459,6 @@ const itens = [
     descricao: "CONTROLE DUPLO DE PC, TRANSPARENTE.",
     categoria: "Jogos"
   },
-    
 // lista de colares
    {
     nome: "COLAR INOX",
@@ -576,7 +473,7 @@ const itens = [
     nome: "COLAR INOX",
     preco: "350 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/colar.jpg",
+    img: "img/Bijuterias/colares/colar (2).jpg",
     descricao: "FEMENINO,COLAR INOX",
     categoria: "Colares"
   },
@@ -695,4 +592,3 @@ card.innerHTML = `
   });
 }
 
-// Mostra todos os produtos ao carregar a página
