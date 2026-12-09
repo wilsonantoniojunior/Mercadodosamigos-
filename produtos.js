@@ -416,7 +416,6 @@ const itens = [
   },
 
 //games e controles
-  {
 {
     nome: "PLAYSTATION 4",
     preco: "17 500 MZN",
@@ -562,6 +561,7 @@ const itens = [
     descricao: "CONTROLE DUPLO DE PC, TRANSPARENTE.",
     categoria: "Jogos"
   },
+    
 // lista de colares
    {
     nome: "COLAR INOX",
